@@ -2,7 +2,7 @@
 
 An open MIT-licensed research sample of **verified paid/freemium Chrome extensions and US paid iOS apps** curated from over **310,000+ Chrome Web Store extensions** and **5.3M+ App Store records**—highlighting high-demand niches where solo developers can build faster, cleaner alternatives.
 
-- **Open Sample in this Repo (MIT License):** 30 verified products (15 paid/IAP Chrome Extensions + 15 US Paid iOS Apps, including 13 high pain-point gaps rated below 4.2★) in CSV & JSON + Python opportunity-gap analyzer.
+- **Open Sample in this Repo (MIT License):** 30 verified products (15 paid/IAP Chrome Extensions + 15 US Paid iOS Apps, including 13 high pain-point gaps rated below 4.2★) in CSV & JSON + Python opportunity-gap analyzer. [Download the free CSV or JSON](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026/releases/tag/sample-v1.0).
 - **Full 300-Product Verified Database (CSV + JSON):** [windseed.app/app-niches-database](https://windseed.app/app-niches-database) (150 Paid Chrome Extensions + 150 US Paid iOS Apps, 60 pain-point gaps `<4.2★`).
 - **Companion Micro-SaaS Pricing Dataset (500 Products):** [windseed.app/niche-database](https://windseed.app/niche-database)
 
