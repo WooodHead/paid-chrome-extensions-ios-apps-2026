@@ -3,9 +3,9 @@
 An open MIT-licensed research sample of **verified paid/freemium Chrome extensions and US paid iOS apps** curated from over **310,000+ Chrome Web Store extensions** and **5.3M+ App Store records**—highlighting high-demand niches where solo developers can build faster, cleaner alternatives.
 
 - **Open Sample in this Repo (MIT License):** 30 verified products (15 paid/IAP Chrome Extensions + 15 US Paid iOS Apps, including 13 high pain-point gaps rated below 4.2★) in CSV & JSON + Python opportunity-gap analyzer. [Download the free CSV or JSON](https://github.com/WooodHead/paid-chrome-extensions-ios-apps-2026/releases/tag/sample-v1.0).
-- **Full 300-Product Verified Database (CSV + JSON):** [windseed.app/app-niches-database](https://windseed.app/app-niches-database) (150 Paid Chrome Extensions + 150 US Paid iOS Apps, 60 pain-point gaps `<4.2★`).
-- **Companion Micro-SaaS Pricing Dataset (500 Products):** [windseed.app/niche-database](https://windseed.app/niche-database)
-- **Full 300-row CSV + JSON:** [WindSeed Paid App & Extension Database](https://windseed.app/app-niches-database?from=gh-app-niches-repo) · **`$9` one-time** (`WELCOME25` auto-applied at checkout, `$12` reg.), or unlock both 2026 CSV datasets + 128 tools with All-Access (`$19/mo` or `$74.25/yr` with `WELCOME25`).
+- **Live App Store & Chrome Extension APIs:** [MarketScope MCP (10 free calls/day · $19)](https://marketscope.windseed.app/#pricing) · [Apify Store](https://apify.com/windseed)
+- **Live SaaS Pricing & Traffic Benchmarks:** [TeardownDesk Pricing Data](https://audit.windtask.com/pricing-data)
+- **Full Live Data Access:** [MarketScope MCP](https://marketscope.windseed.app/#pricing) · [Apify Store](https://apify.com/windseed)
 
 ## Key 2026 Findings (300-Product Benchmark)
 
